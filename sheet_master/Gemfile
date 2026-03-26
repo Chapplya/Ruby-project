@@ -1,0 +1,13 @@
+# frozen_string_literal: true
+
+source "https://rubygems.org"
+
+# Specify your gem's dependencies in sheet_master.gemspec
+gemspec
+
+group :development do
+  gem "rake"
+  gem "rspec"
+  gem "rubocop", "= 0.87.0"
+  gem "rubocop-rspec", "= 1.43.2"
+end
